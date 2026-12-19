@@ -1,5 +1,42 @@
 [
   {
+    "id": "winter",
+    "title": "Winter light",
+    "subtitle": "The quiet hours, from forest to valley.",
+    "items": [
+      {
+        "id": "winter-valley",
+        "title": "Winter valley",
+        "alt": "Night view from a snowy hillside toward a brightly lit town in a dark valley beneath a deep blue, clouded sky.",
+        "section": "winter",
+        "width": 2454,
+        "height": 1636,
+        "src": "assets/photos/winter-valley-1600.webp",
+        "thumb": "assets/photos/winter-valley-640.webp"
+      },
+      {
+        "id": "snow-forest",
+        "title": "Last light in the forest",
+        "alt": "Snow-covered evergreen trees frame a vivid pink-red glow near the horizon. Dark trunks and blue-toned snow fill the foreground.",
+        "section": "winter",
+        "width": 4395,
+        "height": 3988,
+        "src": "assets/photos/snow-forest-1600.webp",
+        "thumb": "assets/photos/snow-forest-640.webp"
+      },
+      {
+        "id": "night-chairlift",
+        "title": "Winter after dark",
+        "alt": "Empty chairlift seats recede across a snow-covered slope at night. A blue-white spotlight cuts through the darkness while red light colors the foreground snow.",
+        "section": "winter",
+        "width": 6000,
+        "height": 4000,
+        "src": "assets/photos/night-chairlift-1600.webp",
+        "thumb": "assets/photos/night-chairlift-640.webp"
+      }
+    ]
+  },
+  {
     "id": "architecture",
     "title": "Architecture",
     "subtitle": "Vienna after dark, stone in daylight.",
